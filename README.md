@@ -1,4 +1,4 @@
-# Hi, I'm Sinval Neto (Neto) 👋
+# Hi, I'm Sinval Neto (Tuxu) 👋
 
 **Full Stack Developer** based in Aracaju, Brazil 🇧🇷 · open to jobs and freelance work
 
