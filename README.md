@@ -42,7 +42,7 @@ Software Engineering student at Cruzeiro do Sul and certified in Full Stack Deve
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/eunetxinhu/) · [Instagram](https://instagram.com/eunetxinhu) · eunetxinhu@gmail.com
+[LinkedIn](https://www.linkedin.com/in/eunetxinhu/) · [Instagram](https://instagram.com/eunetxinhu) · eunetxinhu@hotmail.com
 
 <p align="center">
   <img src="assets/spider-hanging.svg" width="100%" alt="Spider hanging from a web thread" />
